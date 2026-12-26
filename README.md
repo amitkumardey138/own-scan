@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="#download">Download</a> ·
   <a href="#features">Features</a> ·
   <a href="#themes">Themes</a> ·
   <a href="#how-it-works">How it works</a> ·
@@ -26,7 +27,9 @@
 </p>
 
 > [!NOTE]
-> **The source code and APK are not published here yet.** This repository has the documentation and version history. Version 2.0 (26 Dec 2026) is being tested on my phone. It is a personal app and is not on the Play Store.
+> **[Download OWN Scan 2.0 for Android (APK, 27.8 MB)](https://amitkumardey138.github.io/files/OWN-Scan-v2.0.apk)**
+>
+> This is a **test version** (26 Dec 2026). I am still testing it on my phone, so keep your original papers. It is a personal app and is not on the Play Store. The source code is not published yet.
 >
 > Phone pictures on this page are design drawings with sample names, not screenshots.
 
@@ -101,15 +104,22 @@ A small neural network on the phone finds the page. The app then flattens it, tu
 
 [Full version history](CHANGELOG.md)
 
-## Coming with the first release
+## Download
 
-Nothing here can be downloaded yet. These are the planned files:
+| File | Needs | Size |
+|---|---|---|
+| [OWN-Scan-v2.0.apk](https://amitkumardey138.github.io/files/OWN-Scan-v2.0.apk) | Android 10 or newer, 64-bit (arm64) phone | 27.8 MB |
 
-- `OWN-Scan-v2.0.apk` for Android 10 and newer
-- `OWN-Scan-Windows-v1.2.exe`, the small Windows app
-- A SHA-256 checksum for each file, in the release notes
+1. Open the link on your phone and download the file.
+2. Open the file. If Android asks, allow your browser to install apps. This is normal for apps from outside the Play Store.
+3. Open OWN Scan and allow the camera.
 
-[How versions and releases work](docs/04-versioning-and-releases.md)
+- **Google Drive backup may not work for you.** The Google sign-in is still in testing mode. Scanning, editing and sharing work without it.
+- Uninstalling the app deletes scans that are not backed up.
+
+SHA-256: `33b70cc1d5666cae06425d6f0b5ecf0a0a70085991fc1eac3815b2236fc49c0e`
+
+[How to check the file, and how versions work](docs/04-versioning-and-releases.md)
 
 ## Documentation
 
@@ -118,7 +128,7 @@ Nothing here can be downloaded yet. These are the planned files:
 | [1. Features](docs/01-features.md) | Every feature and the version it came in |
 | [2. How it works](docs/02-how-it-works.md) | From photo to finished page |
 | [3. Testing](docs/03-testing.md) | Results, what they mean and known limits |
-| [4. Versioning and releases](docs/04-versioning-and-releases.md) | Version numbers and planned files |
+| [4. Versioning and releases](docs/04-versioning-and-releases.md) | Version numbers and checking the file |
 | [5. Privacy](docs/05-privacy.md) | Offline use, internet permission and backup |
 | [6. Credits](docs/06-credits.md) | Who did what, and the open-source work used |
 
