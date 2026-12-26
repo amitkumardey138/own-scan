@@ -11,7 +11,7 @@ Short pages, one topic each. Read them in order or pick a question.
 | [5. Privacy](05-privacy.md) | Does the app need the internet? What can it see in Google Drive? |
 | [6. Credits](06-credits.md) | Who did what, and which open-source work is used? |
 
-The source code and APK are not published here yet.
+[Download the app](https://amitkumardey138.github.io/files/OWN-Scan-v2.0.apk) (test version 2.0). The source code is not published yet.
 
 ---
 

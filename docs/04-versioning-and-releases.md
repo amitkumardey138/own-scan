@@ -1,6 +1,6 @@
 # 4. Versioning and releases
 
-> **Nothing is released yet.** There is no APK, Windows program or source code to download from this repository today. The names below are the plan for the first release.
+> **Available now:** [OWN-Scan-v2.0.apk](https://amitkumardey138.github.io/files/OWN-Scan-v2.0.apk), a test version. The Windows app and the source code are not published yet.
 
 ## How versions are numbered
 The number is the one the app itself shows, such as 2.0.
@@ -37,17 +37,19 @@ Each Windows version was made together with a phone version.
 | 1.1 | 1.5 | Signs in to Google directly | Older |
 | 1.0 | 1.4 | First Windows app | Older |
 
-## Planned names
+## File names
 | Item | Name |
 |---|---|
 | Tag | `v2.0` |
 | Phone app | `OWN-Scan-v2.0.apk` |
 | Windows app | `OWN-Scan-Windows-v1.2.exe` |
 
-Later releases follow the same pattern. The tag uses the phone app's number.
+Later releases follow the same pattern. A tag will use the phone app's number.
 
-## Checking a file (coming with the first release)
-The release notes will list a SHA-256 checksum for each file. It shows whether your copy is exactly the file that was uploaded.
+## Checking the file
+This SHA-256 checksum shows whether your copy is exactly the file that was uploaded:
+
+`33b70cc1d5666cae06425d6f0b5ecf0a0a70085991fc1eac3815b2236fc49c0e`
 
 On Windows, open PowerShell in the folder with the file and run:
 
@@ -55,9 +57,9 @@ On Windows, open PowerShell in the folder with the file and run:
 Get-FileHash .\OWN-Scan-v2.0.apk -Algorithm SHA256
 ```
 
-Compare the `Hash` value with the one in the release notes. Capital and small letters don't matter. If anything else differs, delete the file and download it again.
+Compare the `Hash` value with the one above. Capital and small letters don't matter. If anything else differs, delete the file and download it again.
 
-A matching checksum means the file is unchanged. It doesn't prove that an app is safe, so only use files from this repository's own Releases page.
+A matching checksum means the file is unchanged. It doesn't prove that an app is safe, so only use the download link in this repository or on my website.
 
 ---
 Previous: [Testing](03-testing.md) · [All docs](README.md) · Next: [Privacy](05-privacy.md)
