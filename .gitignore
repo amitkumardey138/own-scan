@@ -1,0 +1,33 @@
+# Signing keys, passwords and sign-in files: never commit
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keys/
+secrets/
+local.properties
+keystore.properties
+*client_secret*.json
+google-services.json
+.env
+
+# Build output
+.gradle/
+.kotlin/
+.cxx/
+build/
+*.apk
+*.aab
+*.exe
+
+# Personal scans and test photos
+test-photos/
+my-scans/
+
+# Editor and system files
+.idea/
+*.iml
+Thumbs.db
+desktop.ini
