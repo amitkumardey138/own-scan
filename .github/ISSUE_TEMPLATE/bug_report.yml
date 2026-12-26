@@ -8,7 +8,7 @@ body:
       value: |
         **Do not attach real documents or ID cards.** Issues are public. If a picture helps, use a blank page or a made-up one, and check screenshots for names, numbers and faces.
 
-        The app is not released here yet, so this form is for people who already have a test version, or who found a mistake in the documents.
+        Use this form for a problem in the app (test version 2.0) or a mistake in the documents.
   - type: dropdown
     id: area
     attributes:
