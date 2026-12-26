@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem in OWN Scan or its documents
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach real documents or ID cards.** Issues are public. If a picture helps, use a blank page or a made-up one, and check screenshots for names, numbers and faces.
+
+        The app is not released here yet, so this form is for people who already have a test version, or who found a mistake in the documents.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Phone app
+        - Windows app
+        - Documents in this repository
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected and what happened.
+      placeholder: |
+        1. I opened ...
+        2. I tapped ...
+        3. I expected ... but ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "2.0"
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version, or Windows version
+      placeholder: CMF Phone 2 Pro, Android 16
+  - type: textarea
+    id: scene
+    attributes:
+      label: For crop problems, describe the page and background
+      placeholder: White paper on a white table, evening light
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not attached real documents, ID cards or other private information.
+          required: true

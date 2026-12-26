@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the docs first
+    url: https://github.com/amitkumardey138/own-scan/tree/HEAD/docs
+    about: Features, known limits, test results and privacy.
